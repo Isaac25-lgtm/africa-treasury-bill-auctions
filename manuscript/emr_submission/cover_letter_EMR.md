@@ -22,5 +22,5 @@ The closest related work is an IMF staff chapter on Uganda's yield curve (Qu, 20
 Yours sincerely,
 
 Omoding Isaac (corresponding author), on behalf of both authors
-Independent researcher, Kampala, Uganda
+Data Scientist and AI Researcher, Kampala, Uganda
 omodingisaac111@gmail.com

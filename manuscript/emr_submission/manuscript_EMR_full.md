@@ -1,7 +1,7 @@
 # When Treasury Bill Auctions Miss Their Targets: Bid Volumes, Allotments and Maturity Shifts in Uganda, Kenya and Ghana
 
 **Omoding Isaac** (corresponding author)
-Independent researcher, Kampala, Uganda
+Data Scientist and AI Researcher, Kampala, Uganda
 Email: omodingisaac111@gmail.com · Telephone: [+country code number]
 
 **Kakande Alex**
