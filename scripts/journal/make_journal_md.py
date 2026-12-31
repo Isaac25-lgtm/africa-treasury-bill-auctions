@@ -88,7 +88,7 @@ AI_STATEMENT = ("During the preparation of this work the authors used Claude (An
                 "take full responsibility for the content of the publication.")
 
 AUTHORS = """**Omoding Isaac** (corresponding author)
-[Department], Ministry of Health, [City, postcode], [Country]
+Independent researcher, Kampala, Uganda
 Email: omodingisaac111@gmail.com · Telephone: [+country code number]
 
 **Kakande Alex**

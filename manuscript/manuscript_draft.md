@@ -4,7 +4,7 @@
 are in `outputs/tables/` and the run record is in `outputs/reports/run_record.json`.
 
 **Authors:** Omoding Isaac¹ (lead and corresponding author) and Kakande Alex²
-¹ Data Scientist, Ministry of Health. ² Financial Advisor.
+¹ Independent researcher, Kampala, Uganda. ² Financial Advisor.
 **Correspondence:** Omoding Isaac, omodingisaac111@gmail.com
 
 ---
